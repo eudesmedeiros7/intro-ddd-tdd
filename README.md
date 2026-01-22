@@ -1,6 +1,9 @@
 # intro-ddd-tdd
 
 This repository introduces design patterns from scratch with concise, runnable Python examples. It starts with tiny factory-pattern snippets you can execute directly.
+All images and codes in this repository are available on the internet. The main sources used were the following websites:
+1. https://refactoring.guru/
+2. https://sbcode.net/
 
 ## Quick start
 - Python 3.10+ is recommended.
